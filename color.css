@@ -1,0 +1,420 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family:"margarine" ;
+}
+
+body{
+  background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20210827/pngtree-cosmetic-lipstick-makeup-brush-pink-background-image_768166.jpg);
+  height:100vh;
+  width: 100%;
+  background-repeat:no-repeat;
+  background-size:cover;
+  /* background-size: 140%; */
+
+}
+h1{
+  color: aqua;
+  text-align: center;
+}
+h2{
+  color:blue;
+  text-align: center;
+  margin-top: 20PX;
+  /* margin-left: 45%; */
+}
+
+.circle{
+  position: relative;
+}
+.circle1 , .circle2 ,.circle3 , .circle4, .circle5 , .circle6 ,.circle7 , .circle8{
+  /* background-color: aqua; */
+  border-radius: 50%;
+  height: 60px;
+  width: 60px;
+  /* border: 2px solid white; */
+  position: absolute;
+}
+
+.circle1{
+  /* left: 20px; */
+  background-color: #00008c;
+  left: 45%;
+  top: 20%;
+}
+.circle2{
+   left:48%;
+   top: 20%;
+   background-color: #2234a8;
+}
+.circle3{
+  background-color:#1750ac ;
+   left:51% ;
+   top:20% ;
+}
+.circle4{
+   background-color: #4467c4;
+  left:54% ;
+  top: 20%;
+}
+.circle5{
+ background-color:#3373c4 ;
+ left:57% ;
+ top:20% ;
+}
+.circle6{
+ background-color:#5494da ;
+ left: 60%;
+ top: 20%;
+}
+.circle7{
+  background-color:#73B9EE ;
+  top: 20%;
+   left:63% ;
+}
+.circle8{
+  background-color:#87CEFB ;
+  left:66% ;
+   top:20% ;
+}
+/* .h3{ */
+  /* margin-top:200px ; */
+  /* margin-left: 45%; */
+  /* color: red; */
+
+/* } */
+h3{
+  color:red;
+  text-align: center;
+  margin-top: 80PX;
+  font-size: 25px;
+}
+.red-circle{
+  position: relative;
+}
+.circle9 , .circle10 ,.circle11 , .circle12, .circle13, .circle14,.circle15 , .circle16{
+  /* background-color: aqua; */
+  border-radius: 50%;
+  height: 60px;
+  width: 60px;
+  /* border: 2px solid white; */
+  position: absolute;
+}
+.circle9{
+  background-color: #370002;
+  left: 45%;
+  top: 20%;
+}
+.circle10{
+  background-color: #53000E;
+   left:48%;
+   top: 20%;
+}
+.circle11{
+  background-color:#6F0023 ;
+ left:51% ;
+   top:20% ;
+}
+.circle12{
+   background-color: #8D0039;
+  left:54% ;
+  top: 20%;
+}
+.circle13{
+   background-color:#AA104F ;
+  left:57% ;
+ top:20% ;
+}
+.circle14{
+  background-color:#C93667 ;
+ left: 60%;
+ top: 20%;
+}
+.circle15{
+  background-color: #E75480;
+  top: 20%;
+   left:63% ;
+}
+.circle16{
+  background-color:#E76B90 ;
+  left:66% ;
+   top:20% ;
+ 
+}
+h4{
+ color: green;
+ font-size: 23px;
+ text-align: center;
+ margin-top: 90px;
+
+}
+.green-circle{ 
+   position: relative; 
+} 
+.circle17 ,.circle18 ,.circle19 , .circle20, .circle21, .circle22,.circle23, .circle24{
+  background-color: aqua;
+  border-radius: 50%;
+  height: 60px;
+  width: 60px;
+  /* border: 2px solid white; */
+  position: absolute;
+  margin-top:10px ;
+}
+
+.circle17{
+  background-color: #0a5d00;
+  left: 45%;
+  top: 20%;
+}
+.circle18{ 
+   left:48%;
+   top: 20%;
+   background-color: #089000;
+}
+.circle19{
+  background-color:#00c301 ;
+   left:51% ;
+   top:20% ;
+}
+.circle20{
+   background-color: #26D701;
+  left:54% ;
+  top: 20%;
+}
+.circle21{
+ background-color:#4DED30 ;
+ left:57% ;
+ top:20% ;
+}
+.circle22{
+ background-color:#7CFc00;
+ left: 60%;
+ top: 20%;
+}
+.circle23{
+  background-color:#95f985;
+  top: 20%;
+   left:63% ;
+}
+.circle24{
+  background-color:#B7FFBF ;
+  left:66% ;
+   top:20% ;
+}
+
+h5{
+  color:purple;
+  text-align: center;
+  margin-top: 76PX;
+  font-size: 23px;
+  /* margin-left: 45%; */
+}
+
+.purple-circle{
+  position: relative;
+}
+.circle25 , .circle26 ,.circle27 , .circle28, .circle29 , .circle30 ,.circle31 , .circle32{
+  /* background-color: aqua; */
+  border-radius: 50%;
+  height: 60px;
+  width: 60px;
+  /* border: 2px solid white; */
+  position: absolute;
+  /* margin-top: 400px; */
+}
+
+.circle25{
+  background-color: #5d1c59;
+  left: 45%;
+  top: 20%;
+}
+.circle26{
+   left:48%;
+   top: 20%;
+   background-color: #5d1c59;
+}
+.circle27{
+  background-color:#7c2677 ;
+   left:51% ;
+   top:20% ;
+}
+.circle28{
+   background-color: #892a83;
+  left:54% ;
+  top: 20%;
+}
+.circle29{
+ background-color:#9b3095;
+ left:57% ;
+ top:20% ;
+}
+.circle30{
+ background-color:#ae35a7;
+ left: 60%;
+ top: 20%;
+}
+.circle31{
+  background-color:#c440bc ;
+  top: 20%;
+   left:63% ;
+}
+.circle32{
+  background-color:#cd60c7;
+  left:66% ;
+   top:20% ;
+}
+
+
+h6{
+  color:#c0009b;
+  text-align: center;
+  margin-top: 87PX;
+  font-size: 24px;
+  /* margin-left: 45%; */
+}
+
+.pink-circle {
+  position: relative;
+}
+  
+
+.circle33, .circle34 ,.circle35 , .circle36, .circle37 , .circle38 ,.circle39 , .circle40{
+  /* background-color: aqua; */
+  border-radius: 50%;
+  height: 60px;
+  width: 60px;
+  /* border: 2px solid white; */
+  position: absolute;
+  margin-top: 420px;
+}
+
+.circle33{
+  background-color: #810c59;
+  left: 45%;
+  top: 20%;
+}
+.circle34{
+   left:48%;
+   top: 20%;
+   background-color: #c0009b;
+}
+.circle35{
+  background-color:#e600bb;
+   left:51% ;
+   top:20% ;
+}
+.circle36{
+   background-color: #ff00cd;
+  left:54% ;
+  top: 20%;
+}
+.circle37{
+ background-color:#ff31d6;
+ left:57% ;
+ top:20% ;
+}
+.circle38{
+ background-color:#ff5bdf;
+ left: 60%;
+ top: 20%;
+}
+.circle39{
+  background-color:#ff7EE5;
+  top: 20%;
+   left:63% ;
+}
+.circle40{
+  background-color:#ffbff3;
+  left:66% ;
+   top:20% ;
+}
+
+
+p{
+  color:#bb4a00;
+  text-align: center;
+  margin-top: 94PX;
+  font-size: 24px;
+  /* margin-left: 45%; */
+}
+
+.pink-circle {
+  position: relative;
+}
+  
+
+.circle41, .circle42 ,.circle43 , .circle44, .circle45 , .circle46 ,.circle47 , .circle48{
+  /* background-color: aqua; */
+  border-radius: 50%;
+  height: 60px;
+  width: 60px;
+  /* border: 2px solid white; */
+  position: absolute;
+  margin-top: 540px;
+}
+
+.circle41{
+  background-color: #e45a00;
+  left: 45%;
+  top: 20%;
+}
+.circle42{
+   left:48%;
+   top: 20%;
+   background-color: #fc6400;
+}
+.circle43{
+  background-color:#ff7216;
+   left:51% ;
+   top:20% ;
+}
+.circle44{
+   background-color: #ff812e;
+  left:54% ;
+  top: 20%;
+}
+.circle45{
+ background-color:#ff9047;
+ left:57% ;
+ top:20% ;
+}
+.circle46{
+ background-color:#ff9f5f;
+ left: 60%;
+ top: 20%;
+}
+.circle47{
+  background-color:#ffad78;
+  top: 20%;
+   left:63% ;
+}
+.circle48{
+  background-color:#ffbc90;
+  left:66% ;
+   top:20% ;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
